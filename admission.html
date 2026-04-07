@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admissions - Blooming Buds School</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      .hover-scale:hover {
+        transform: scale(1.05);
+        transition: 0.3s;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-50">
+    <div id="header"></div>
+
+    <main>
+      <!-- ================= HERO ================= -->
+      <section
+        class="relative h-[420px] flex items-center justify-center text-white text-center"
+      >
+        <img
+          src="assets/images/admission.jpg"
+          class="absolute inset-0 w-full h-full object-cover"
+        />
+
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-blue-900/80 to-black/70"
+        ></div>
+
+        <div class="relative z-10">
+          <h1 class="text-4xl md:text-6xl font-bold">Admissions 2026–27</h1>
+          <p class="mt-4 text-lg">Start Your Child’s Journey With Us</p>
+        </div>
+      </section>
+
+      <!-- ================= PROCESS TIMELINE ================= -->
+      <section class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+          <h2 class="text-3xl font-bold text-center mb-12">
+            Admission Process
+          </h2>
+
+          <div class="space-y-8 border-l-4 border-blue-600 pl-6">
+            <div>
+              <h3 class="font-semibold text-lg">Step 1: Enquiry</h3>
+              <p class="text-gray-600">Submit enquiry form or visit campus.</p>
+            </div>
+
+            <div>
+              <h3 class="font-semibold text-lg">Step 2: Interaction</h3>
+              <p class="text-gray-600">
+                Student and parent interaction session.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="font-semibold text-lg">Step 3: Documents</h3>
+              <p class="text-gray-600">Submit required documents.</p>
+            </div>
+
+            <div>
+              <h3 class="font-semibold text-lg">Step 4: Confirmation</h3>
+              <p class="text-gray-600">Fee payment & admission confirmation.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FEE STRUCTURE ================= -->
+      <section class="py-20 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-6">
+          <h2 class="text-3xl font-bold text-center mb-12">
+            Fee Structure (Approx)
+          </h2>
+
+          <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow text-center hover-scale">
+              <h3 class="font-bold text-xl mb-2">Primary</h3>
+              <p class="text-gray-600 mb-3">Class I – V</p>
+              <p class="text-2xl font-bold text-blue-600">₹15,000/year</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow text-center hover-scale">
+              <h3 class="font-bold text-xl mb-2">Middle</h3>
+              <p class="text-gray-600 mb-3">Class VI – VIII</p>
+              <p class="text-2xl font-bold text-blue-600">₹20,000/year</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow text-center hover-scale">
+              <h3 class="font-bold text-xl mb-2">Secondary</h3>
+              <p class="text-gray-600 mb-3">Class IX – X</p>
+              <p class="text-2xl font-bold text-blue-600">₹25,000/year</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DOCUMENTS ================= -->
+      <section class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+          <h2 class="text-3xl font-bold text-center mb-10">
+            Documents Required
+          </h2>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-gray-50 p-4 rounded shadow">Birth Certificate</div>
+            <div class="bg-gray-50 p-4 rounded shadow">
+              Transfer Certificate
+            </div>
+            <div class="bg-gray-50 p-4 rounded shadow">
+              Previous Report Card
+            </div>
+            <div class="bg-gray-50 p-4 rounded shadow">Aadhaar Card</div>
+            <div class="bg-gray-50 p-4 rounded shadow">Passport Photos</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FAQ ================= -->
+      <section class="py-20 bg-gray-100">
+        <div class="max-w-4xl mx-auto px-6">
+          <h2 class="text-3xl font-bold text-center mb-10">
+            Frequently Asked Questions
+          </h2>
+
+          <div class="space-y-4">
+            <details class="bg-white p-4 rounded shadow">
+              <summary class="font-semibold cursor-pointer">
+                What is the admission age criteria?
+              </summary>
+              <p class="mt-2 text-gray-600">
+                Age criteria depends on the class applied.
+              </p>
+            </details>
+
+            <details class="bg-white p-4 rounded shadow">
+              <summary class="font-semibold cursor-pointer">
+                Is transport facility available?
+              </summary>
+              <p class="mt-2 text-gray-600">
+                Yes, transport facility is available in nearby areas.
+              </p>
+            </details>
+
+            <details class="bg-white p-4 rounded shadow">
+              <summary class="font-semibold cursor-pointer">
+                How to apply for admission?
+              </summary>
+              <p class="mt-2 text-gray-600">
+                Fill the enquiry form or visit the school office.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FORM ================= -->
+      <section class="py-20 bg-blue-700 text-white">
+        <div class="max-w-4xl mx-auto px-6">
+          <h2 class="text-3xl font-bold text-center mb-8">Admission Enquiry</h2>
+
+          <form
+            class="grid md:grid-cols-2 gap-6 bg-white p-6 rounded-xl text-black"
+          >
+            <input
+              type="text"
+              placeholder="Student Name"
+              class="p-3 border rounded"
+            />
+            <input
+              type="text"
+              placeholder="Parent Name"
+              class="p-3 border rounded"
+            />
+
+            <input
+              type="tel"
+              placeholder="Mobile Number"
+              class="p-3 border rounded"
+            />
+            <input
+              type="text"
+              placeholder="Class Applying"
+              class="p-3 border rounded"
+            />
+
+            <textarea
+              placeholder="Message"
+              class="p-3 border rounded md:col-span-2"
+            ></textarea>
+
+            <button
+              class="bg-blue-600 text-white py-3 rounded md:col-span-2 hover:bg-blue-800"
+            >
+              Submit Enquiry
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- ================= CTA ================= -->
+      <section class="py-16 bg-gray-900 text-white text-center">
+        <h2 class="text-3xl font-bold mb-4">Admissions Closing Soon</h2>
+
+        <p class="mb-6 text-gray-300">
+          Don’t miss the opportunity for your child’s bright future
+        </p>
+
+        <a
+          href="contact.html"
+          class="bg-blue-600 px-6 py-3 rounded hover:bg-blue-700"
+        >
+          Contact Now
+        </a>
+      </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
